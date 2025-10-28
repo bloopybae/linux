@@ -262,7 +262,7 @@ OPTIONS
 	is printed. This is the full execution path leading to the sample. This is only supported when the
 	sample was recorded with perf record -b or -j any.
 
-	Use brstackinsnlen to print the brstackinsn lenght. For example, you
+	Use brstackinsnlen to print the brstackinsn length. For example, you
 	can’t know the next sequential instruction after an unconditional branch unless
 	you calculate that based on its length.
 
